@@ -1,4 +1,4 @@
-import Chat from "../models/Chat.js";
+import Chat from "../models/chat.js";
 import askGemini from "../services/geminiService.js";
 
 export const askQuestion = async (req, res) => {
