@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://ai-faq-assistant-fip5.onrender.com/api";
 
 export const sendQuestion = async (question) => {
   try {
